@@ -40,7 +40,7 @@
 
 ### Запуск и демонстрация
 
-Из папки `Лаб-2` запустить в PowerShell:
+Запустить в PowerShell:
 
 ```powershell
 .\Materials\CLIPS\CLIPSDOS64.exe
